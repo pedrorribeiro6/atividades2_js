@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratos</title>
+</head>
+<body>
+    <h1>Vamos escolher seu Prato!</h1>
+    <button onclick="checarPrato()">Checar Prato</button>
+    <div id="resultado"></div>
+
+    <script>
+        function checarPrato(){
+            let prato = prompt("Escolha entre: A)Pizza B)Hamburguer C)Sushi D)Salada").toUpperCase();
+            let nome = prompt("Fale seu nome: ");
+
+            let tipoPrato = "";
+            switch (prato){
+                case "A": 
+                tipoPrato = "Pizza";
+                break;
+                case "B": 
+                tipoPrato = "Hamburguer";
+                break;
+                case "C": 
+                tipoPrato = "Sushi";
+                break;
+                case "D": 
+                tipoPrato = "Salaada";
+                break;
+                default:
+                    tipoPrato = "Um Prato Inválido, Escreva corretamente"
+                    break;
+            }
+            document.getElementById("resultado").innerHTML = `
+            ${nome}, Voce escolheu ${tipoPrato}`
+        }
+    </script>
+</body>
+</html>
+
+Pode dar 0, eu não me importo
